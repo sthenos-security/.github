@@ -12,6 +12,7 @@ Built for teams shipping with Claude Code, Codex, Cursor, OpenCode, and current 
 
 Learn more at [sthenosec.com](https://sthenosec.com) or [contact us](mailto:info@sthenosec.com).
 
+Public repository map: [REACHABLE-REPOSITORIES.md](../REACHABLE-REPOSITORIES.md).
 
 ---
 
@@ -21,5 +22,3 @@ Learn more at [sthenosec.com](https://sthenosec.com) or [contact us](mailto:info
 
 ---
 [![SPONSORED BY E2B FOR STARTUPS](https://img.shields.io/badge/SPONSORED%20BY-E2B%20FOR%20STARTUPS-ff8800?style=for-the-badge)](https://e2b.dev/startups)
-
-
